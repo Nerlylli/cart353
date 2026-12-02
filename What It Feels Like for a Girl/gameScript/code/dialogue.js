@@ -14,6 +14,7 @@ let isTyping = false;
 // current
 let dialogues = [];
 let currentDialogue = 0;
+let battleStarted = false;
 
 function unlockDiary() {
 
@@ -74,8 +75,9 @@ function nextDialogue() {
 
         hideDialogue();
 
-        if (dialogues === livingDialogues) {
+        if (dialogues === livingDialogues && !battleStarted) {
             unlockDiary();
+            battleStarted = true;
             showRoundOne();
             // showRoundTwo();
             // showRoundThree();
@@ -86,6 +88,8 @@ function nextDialogue() {
 
 // previous
 function previousDialogue() {
+
+    if (battleStarted) return;
 
     if (currentDialogue > 0) {
 
@@ -162,11 +166,12 @@ startDialogue(bedDialogues);
 // BATTLE
 let playerPoints = 0;
 let hasChosenCard = false;
+let currentRound = 1;
 
 // card choice
 function chooseCard(choice) {
 
-    if (hasChosenCard) return;
+    if (!battleStarted || hasChosenCard) return;
 
     hasChosenCard = true;
 
@@ -184,25 +189,71 @@ function chooseCard(choice) {
     }
 
     console.log("Player points:", playerPoints);
-}
 
+    setTimeout(function () {
+        if (currentRound === 1) {
+            document.querySelector(".roundOne").style.display = "none";
+            showRoundTwo();
+        }
+        else if (currentRound === 2) {
+            document.querySelector(".roundTwo").style.display = "none";
+            showBattleResult();
+        }
+        // else if (currentRound === 3) {
+        //     document.querySelector(".roundThree").style.display = "none";
+        //     // showRoundThree();
+        //     console.log("FINAL SCORE:", playerPoints);
+        // }
+    }, 500);
+}
 
 // round one
 function showRoundOne() {
     const roundOne = document.querySelector(".roundOne")
     roundOne.style.display = "flex"
 
+    currentRound = 1;
     hasChosenCard = false;
-    playerPoints = 0;
+    // playerPoints = 0;
 }
 // round two
-// function showRoundTwo() {
-//     const roundOne = document.querySelector("roundTwo")
-//     roundOne.style.display = "flex"
-// }
+function showRoundTwo() {
+    const roundTwo = document.querySelector(".roundTwo")
+    roundTwo.style.display = "flex"
+
+    currentRound = 2;
+    hasChosenCard = false;
+    // playerPoints = 0;
+}
+
+// ending outcome
+function showBattleResult() {
+    const result = document.querySelector(".battleResult");
+    result.style.display = "block";
+
+    // if the score = 4, they will get the tower ending
+    if (playerPoints === 4) {
+        document.getElementById("tower").style.display = "block";
+    }
+    // if the score = 3, they will get the six of swords ending
+    else if (playerPoints >= 2 && playerPoints <= 3) {
+        document.getElementById("sixOfSwords").style.display = "block";
+    }
+    // if the score <=2, they will get the moon ending
+    else if (playerPoints <= 1) {
+        document.getElementById("moon").style.display = "block";
+    }
+
+    console.log(playerPoints);
+}
+
 // // round three
 // function showRoundThree() {
-//     const roundOne = document.querySelector(roundThree")
-//     roundOne.style.display = "flex"
+//     const roundThree = document.querySelector(".roundThree")
+//     roundThree.style.display = "flex"
+
+//     currentRound = 3;
+//     hasChosenCard = false;
+//     // playerPoints = 0;
 // }
 

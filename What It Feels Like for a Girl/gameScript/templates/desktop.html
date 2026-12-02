@@ -23,6 +23,7 @@
     <link rel="stylesheet" href="../css/desktop.css">
     <link rel="stylesheet" href="../css/popup.css">
     <link rel="stylesheet" href="../css/battle.css">
+
     <!-- java -->
     <script src="../code/popup.js" defer></script>
     <script src="../code/background.js" defer></script>
@@ -48,8 +49,6 @@
                     <img class="roomObjects" id="livingDoor" src="../assets/images/rooms/HOME/livingspace/halfDoor.png"
                         style="display: none;">
 
-
-
                 </div>
                 <!-- dialogue box -->
                 <div id="dialogueUI">
@@ -64,8 +63,8 @@
 
                 <!-- battle -->
                 <div alt="battle">
+                    <!-- ROUND ONE -->
                     <div class="roundOne" style=display:none;>
-
                         <button class="tarot-card" type="button" onclick="chooseCard('fool')">
                             <img alt="theFool" src="../assets/images/battles/mom/Fool.png">
                         </button>
@@ -78,16 +77,40 @@
                             <img alt="fiveOfCups" src="../assets/images/battles/mom/fiveOfCups.png">
                         </button>
                     </div>
+                    <!-- ROUND TWO -->
                     <div class="roundTwo" style=display:none;>
-                        <img alt="wheelOfFortune_R" src="../assets/images/battles/mom/wheelOfFortune_R.png">
-                        <img alt="death" src="../assets/images/battles/mom/death.png">
-                        <img alt="sixOfSwords_R" src="../assets/images/battles/mom/sixOfSwords_R.png">
+                        <button class="tarot-card" type="button" onclick="chooseCard('fool')">
+                            <img alt="wheelOfFortune_R" src="../assets/images/battles/mom/wheelOfFortune_R.png">
+                        </button>
+
+                        <button class="tarot-card" type="button" onclick="chooseCard('wand')">
+                            <img alt="death" src="../assets/images/battles/mom/death.png">
+                        </button>
+
+                        <button class="tarot-card" type="button" onclick="chooseCard('cups')">
+                            <img alt="sixOfSwords_R" src="../assets/images/battles/mom/sixOfSwords_R.png">
+                        </button>
                     </div>
-                    <div class="roundThree" style="display:none">
-                        <img alt="tower" src="../assets/images/battles/mom/Tower.png">
-                        <img alt="moon" src="../assets/images/battles/mom/Moon.png">
-                        <img alt="sixOfSwords" src="../assets/images/battles/mom/sixOfSwords.png">
+
+                    <!-- OUTCOME-->
+                    <div class="battleResult" style="display: none;">
+                        <a href="visualNovel_tower.html">
+                            <button class="tarot-card">
+                                <img id="tower" src="../assets/images/battles/mom/Tower.png" alt="tower">
+                            </button>
+
+
+                        </a>
+
+                        <a href="visualNovel_six.html">
+                            <img id="sixOfSwords" src="../assets/images/battles/mom/sixOfSwords.png" alt="sixOfSwords">
+                        </a>
+
+                        <a href="visualNovel_moon.html">
+                            <img id="moon" src="../assets/images/battles/mom/Moon.png" alt="moon">
+                        </a>
                     </div>
+
                 </div>
 
             </div>
@@ -122,18 +145,12 @@
                                                 style="position: absolute; height: 20%; width: 30%; top: 5%; left: 30%;">
 
                                             <!-- buttons -->
-                                            <button class="entry" style="left: 40px;top: 270px;">entry
-                                                #1</button><br>
                                             <button class="entry" style="left: 40px;top: 310px;">entry
-                                                #2</button><br>
+                                                #1</button><br>
                                             <button class="entry" style="left: 40px;top: 350px;">entry
-                                                #3</button><br>
+                                                #2</button><br>
                                             <button class="entry" style="left: 40px;top: 390px;">entry
-                                                #4</button><br>
-                                            <button class="entry" style="left: 40px;top: 430px;">entry
-                                                #5</button><br>
-                                            <button class="entry" style="left: 40px;top: 470px;">entry
-                                                #6</button><br>
+                                                #3</button><br>
                                         </div>
                                         <!-- diary entries -->
                                         <div class="diary entries">
@@ -143,48 +160,25 @@
                                             </div>
 
                                             <div>
-                                                <p id="entry1" alt-title="The Moon" data-message="Dear diary,
-                                                    when I was younger, I wanted to live on the moon. I imagined myself
-                                                    becoming a princess astronaut as an adult, and
-                                                    traveling through the galaxy. I would be the first woman to ever
-                                                    step foot on every single planet in the Milky Way, and the first
-                                                    person to travel through other galaxies. I
-                                                    would live in space for the rest of my days, get old, explode in my
-                                                    rocket
-                                                    ship and become one with the stars. 
-                                                    Now the moon portends a difficult, unclear path ahead. What will
-                                                    be
-                                                    of tomorrow? Will I become everything I’ve ever
-                                                    dreamed of or just a physical proof of my wasted potential? Will
-                                                    I
-                                                    become like my mom?; end up with someone like dad? 
-                                                    I hate the moon, it only shows up when it’s dark outside. It
-                                                    leaves
-                                                    me all alone with my thoughts. If I ever become an
-                                                    astronaut, I’m not setting foot on that planet.">
-
+                                                <p id="entry3" alt-title="Wheel of Fortune"
+                                                    data-message="Dear diary, my mother said that falling in love with a man is like a gamble. You either get the fortune or the doom. I wanted to ask her which one she think she got, but I feel like I already know the answer.. and she’d probably go crazy if she had to reflect on who she chose to spend her life with… 
+My mom is always working, always tired, always bitter, always complaining, always on edge— mostly because of the cards she’s been dealt with, I know that. Yet, she’s always telling me that some of the things I do makes me non-marriage material, and that if I don’t change my ways, I’ll never get to have the life she has. I hope she’s right. Despite what mom says about life, when I fall in love, I'll reverse our family's faith and make sure that my wheel of fortune is only filled with lucky and luckier choices.">
+                                                </p>
                                             </div>
 
-                                            <p id="entry2" alt-title="" data-message=""></p>
-                                            <p id="entry3" alt-title="Wheel of Fortune"
-                                                data-message="Dear diary, my mother said that falling in love with a man is like a gamble. You either get the fortune or the doom. I wanted to ask her which one she think she got, but I feel like I already know the answer.. and she’d probably go crazy if she had to reflect on who she chose to spend her life with… 
-My mom is always working, always tired, always bitter, always complaining, always on edge— mostly because of the cards she’s been dealt with, I know that. Yet, she’s always telling me that some of the things I do makes me non-marriage material, and that if I don’t change my ways, I’ll never get to have the life she has. I hope she’s right. When I fall in love, I’ll make sure that my wheel of fortune is only filled with lucky and luckier choices. ">
+                                            <p id="entry1" alt-title="The Fool" data-message="Dear diary,
+am I a fool for believing that there is more to life than what I know? Mom always tells me that faith is already pre-written and we have no say over it. She tells me that it is determined by the people we surround ourselves with, and that because she grew up around her mother, she ended up like her; and because I grew up like my mother, I’ll grow up to become her and the cycle will repeat. “That’s just how life is”, she says. 
+I don’t mind being a fool. I am meant for more than a husband who lies. I am meant for more than a daughter who yells. I am meant for more than housework. I am meant for more than the expectations put on me. 
+">
                                             </p>
-                                            <p id="entry4" alt-title="The Fool"
-                                                data-message="Dear diary, 
-Am I a fool for wanting to start over again even though my parents have given me everything anyone could ask for? I mean, I go to a private school, I live in a suburban two-parent household, I am fed, clothed, and yet.. It always feels like something is missing. 
-As a kid, my mom used to always yell at me, and she hit me quite a few times, even though,  she denies it. My dad hasn’t really done anything, and that’s the issue. 
-I wanna leave. Leave my my family, my home, my town and start over again. 
-Am I fool for wanting to take a leap of faith? Am I risking too much? Am I a fool for wanting more? I don’t mind being a fool. I am meant for more. ">
-                                            </p>
-                                            <p id="entry5" alt-title="Death"
+
+                                            <p id="entry2" alt-title="Death"
                                                 data-message="	Dear diary,
 I think a part of my mom has died ever since she found out that dad had been cheating on her. She believed me right away, saying it wasn’t the first time he’s done it, but it was so long ago, she thought he had changed.
 I thought she was going to leave him. She’d think “I have to set an example for my daughter. I don’t want her to grow up thinking that being treated this way is acceptable. I have to leave.” But she didn’t. She swept it under the rug, and hasn’t even brought it up to him. 
 What is she so scared of that makes it so hard for her to accept change? She’s holding onto him for dear life, and for what? If she’d let their relationships die, I think it would be better for all of us. Out with the old, in with the new. 
 I’m talking about her in a mean way, but I feel for her. I know what it’s like to love someone so hard that you lose yourself over time — I got it trait from her. I’m more like her than I like to admit, and I hate it.">
                                             </p>
-                                            <p id="entry6" alt-title="Six of Swords" data-message=""></p>
                                         </div>
                                         <div alt="rings">
                                             <img src="../assets/images/story/rings.png"

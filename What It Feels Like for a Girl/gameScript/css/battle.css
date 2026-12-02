@@ -1,5 +1,18 @@
-/* ROUND ONE */
-.roundOne {
+.tarot-card {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    position: absolute;
+    transition: transform 0.3s ease;
+    display: inline-block;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.roundOne,
+.roundTwo,
+.battleResult {
     display: none;
     position: absolute;
     z-index: 10;
@@ -13,17 +26,30 @@
 
 [alt="theFool"],
 [alt="fiveOfCups"],
-[alt=tenOfWands] {
+[alt="tenOfWands"],
+[alt="wheelOfFortune_R"],
+[alt="death"],
+[alt="sixOfSwords_R"],
+[alt="tower"],
+[alt="moon"],
+[alt="sixOfSwords"] {
     position: absolute;
     cursor: pointer;
 }
 
 [alt="theFool"]:hover,
 [alt="fiveOfCups"]:hover,
-[alt=tenOfWands]:hover {
+[alt="tenOfWands"]:hover,
+[alt="wheelOfFortune_R"]:hover,
+[alt="death"]:hover,
+[alt="sixOfSwords_R"]:hover,
+[alt="tower"]:hover,
+[alt="moon"]:hover,
+[alt="sixOfSwords"]:hover {
     transform: translateY(10px);
 }
 
+/* ROUND ONE */
 [alt="theFool"] {
     width: 250px;
     height: auto;
@@ -38,26 +64,64 @@
     top: 0px;
 }
 
-[alt=tenOfWands] {
+[alt="tenOfWands"] {
     width: 325px;
     height: auto;
     right: -395px;
     top: -80px;
 }
 
-.tarot-card {
-    background: none;
-    border: none;
-    padding: 0;
-    cursor: pointer;
-    transition: transform 0.3s ease;
-
-
-    all: unset;
-    display: inline-block;
-    margin: 0;
-    box-sizing: border-box;
+/* ROUND TWO */
+[alt="wheelOfFortune_R"] {
+    width: 325px;
+    height: auto;
+    right: 150px;
+    top: 0;
 }
 
-/* ROUND TWO */
-/* ROUND THREE */
+[alt="death"] {
+    width: 250px;
+    height: auto;
+    right: -110%;
+    top: 0;
+}
+
+[alt="sixOfSwords_R"] {
+    width: 510px;
+    height: auto;
+    left: 70%;
+    top: 0;
+}
+
+/* BATTLE OUTCOME */
+.battleResult {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+[alt="tower"] {
+    display: none;
+    width: 300px;
+    right: -140%;
+    top: -70%;
+    height: auto;
+}
+
+[alt="moon"] {
+    display: none;
+    width: 300px;
+    left: -90px;
+    top: -60px;
+    height: auto;
+}
+
+
+[alt="sixOfSwords"] {
+    display: none;
+    width: 450px;
+    left: -190px;
+    top: -10px;
+    height: auto;
+}
