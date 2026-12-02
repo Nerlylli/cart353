@@ -15,32 +15,7 @@ const livingDialogues = [
     },
     {
         speaker: "DAD",
-        text: "See ? That’s what I don’t like about you."
-    },
-    {
-        speaker: "MOM",
-        text: "Here we go!"
-    },
-    {
-        speaker: "DAD",
-        text: "No, really! You only do good deeds so you can use it against other people. I’m tired, Gladys."
-    },
-
-    {
-        speaker: "MOM",
-        text: "I'm tired too, Alix."
-    },
-    {
-        speaker: "DAD",
         text: "*STORMS OUT*"
-    },
-    {
-        speaker: "MOM",
-        text: "Alix, stop! Don't leave! I'm sorry."
-    },
-    {
-        speaker: "MOM",
-        text: "*sighs*"
     },
 
     // MOM AND ME
@@ -86,19 +61,11 @@ const livingDialogues = [
     },
     {
         speaker: "ME",
-        text: "What the f*ck, mom!"
+        text: "What? Why"
     },
     {
         speaker: "MOM",
-        text: "HEY! LANGUAGE!"
-    },
-    {
-        speaker: "ME",
-        text: "Are you serious? You’re just gonna let him."
-    },
-    {
-        speaker: "MOM",
-        text: "What else do you want me to do?"
+        text: "What would I even do after bringing up to him?"
     },
     {
         speaker: "ME",
@@ -107,18 +74,6 @@ const livingDialogues = [
     {
         speaker: "MOM",
         text: "That’s just what it means to be a wife, sweetie."
-    },
-    {
-        speaker: "ME",
-        text: "Being a wife is to be cheated on?"
-    },
-    {
-        speaker: "MOM",
-        text: "To be a wife is to serve and suffer."
-    },
-    {
-        speaker: "ME",
-        text: "Huh..."
     },
     {
         speaker: "MOM",
@@ -149,10 +104,6 @@ const livingDialogues = [
         text: "I told myself; I won’t be a single woman. Never. I won’t allow my man to walk away from me. I will not let my children grow up without a father. I’m doing all of this for you. It’s all for you."
     },
     {
-        speaker: "",
-        text: "*SILENCE*"
-    },
-    {
         speaker: "ME",
         text: "I’m not asking that of you, though. And I keep on telling you to stand up for yourself, so why do you keep insisting that you’re doing it for me?"
     },
@@ -181,34 +132,6 @@ const livingDialogues = [
         text: "It doesn’t need to be for the rest of your life."
     },
     {
-        speaker: "MOM",
-        text: "This conversation is over!"
-    },
-    {
-        speaker: "ME",
-        text: "But mom!"
-    },
-    {
-        speaker: "MOM",
-        text: "No. I’m done talking about this with you! You always think you’re so much smarter than everyone else around you."
-    },
-    {
-        speaker: "ME",
-        text: "That’s not true, I just feel bad."
-    },
-    {
-        speaker: "MOM",
-        text: "So you pity me?"
-    },
-    {
-        speaker: "ME",
-        text: "Oh. My. Gawd."
-    },
-    {
-        speaker: "ME",
-        text: "Just listen to me."
-    },
-    {
         speaker: "ME",
         text: "This does not need to be your faith. "
     },
@@ -221,17 +144,12 @@ const livingDialogues = [
         text: "You can choose to reject this life. "
     },
     {
-        speaker: "MOM",
-        text: "Just wait until you fall in love, you won’t be so quick to criticize me anymore."
-    },
-
-    {
         speaker: "ME",
-        text: "I’m not falling in love with someone like dad, so I'll think I'll be fine."
+        text: "I choose to reject this life. "
     },
     {
         speaker: "MOM",
-        text: "*ROLLS EYES*"
+        text: "That's not what I want for you though... I won't let you reject this life."
     },
     {
         speaker: "NARRATOR",
@@ -245,5 +163,4 @@ const livingDialogues = [
         speaker: "NARRATOR",
         text: "THE CHOICES YOU MAKE WILL IMPACT YOUR FAITH."
     },
-
 ]
