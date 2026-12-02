@@ -5,6 +5,8 @@ const speakerBox = document.querySelector(".sName");
 const dialogueText = document.getElementById("dialogueText");
 const speakerName = document.getElementById("speakerName");
 
+const characterImage = document.getElementById("characterImage");
+
 // visual novel animation
 let typingSpeed = 35;
 let typingInterval = null;
@@ -34,6 +36,21 @@ function showDialogue() {
 
     speakerName.textContent = dialogue.speaker;
     dialogueText.textContent = "";
+
+    // mom appears
+    if (dialogue.speaker === "MOM") {
+        characterImage.src = "../assets/images/characthers/mom.png";
+        characterImage.style.display = "block";
+    }
+
+    else if (dialogue.speaker === "DAD") {
+        characterImage.src = "../assets/images/characthers/dad.png";
+        characterImage.style.display = "block";
+    }
+
+    else {
+        characterImage.style.display = "none";
+    }
 
     charIndex = 0;
     isTyping = true;
